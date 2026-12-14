@@ -34,6 +34,8 @@
 
   const name = document.getElementById("tlName");
   if (name && S.name) name.textContent = S.name;
+  const role = document.getElementById("tlRole");
+  if (role && S.role) role.innerHTML = `${esc(S.role)}<br>${esc(S.city || "")}`;
 
   /* Abuja clock */
   const timeFmt = new Intl.DateTimeFormat("en-NG", { timeZone: "Africa/Lagos", hour: "numeric", minute: "2-digit", hour12: true });
