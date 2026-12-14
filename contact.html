@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Start a project or support the challenge</title>
+  <meta name="description" content="Hire me for brand, UI or web design, or support The 90 Day Hustle.">
+  <meta name="theme-color" content="#0F4D3A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <h1 class="display">Let's make something good.</h1>
+        <p class="page-hero__lede">Tell me about your project and I'll reply within two working days.</p>
+      </div>
+    </section>
+
+    <section class="block block--tight">
+      <div class="wrap contact-grid">
+        <form class="card form" data-form="hire" novalidate>
+          <div class="form__row">
+            <div>
+              <label for="hName">Your name</label>
+              <input id="hName" name="name" required autocomplete="name">
+            </div>
+            <div>
+              <label for="hEmail">Email</label>
+              <input id="hEmail" name="email" type="email" required autocomplete="email">
+            </div>
+          </div>
+          <label for="hCompany">Company or brand <span class="opt">(optional)</span></label>
+          <input id="hCompany" name="company" autocomplete="organization">
+          <fieldset class="checks">
+            <legend>What do you need?</legend>
+            <div id="serviceChecks"></div>
+          </fieldset>
+          <label for="hBudget">Budget</label>
+          <select id="hBudget" name="budget">
+            <option value="">Choose a range</option>
+            <option>Under ₦150,000</option>
+            <option>₦150,000 to ₦500,000</option>
+            <option>₦500,000 to ₦1,500,000</option>
+            <option>Above ₦1,500,000</option>
+            <option>Not sure yet</option>
+          </select>
+          <label for="hMsg">About the project</label>
+          <textarea id="hMsg" name="message" rows="5" required placeholder="What you're building, who it's for, and when you need it."></textarea>
+          <button type="submit" class="btn btn--green">Send project details</button>
+          <p class="form__msg" role="status"></p>
+        </form>
+
+        <aside class="direct">
+          <h2 class="h2 h2--sm">Or reach me directly</h2>
+          <ul class="direct__list" id="direct"></ul>
+          <ul class="socials socials--dark" id="contactSocials"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="support" id="support">
+      <div class="wrap support__grid">
+        <div>
+          <h2 class="h2 h2--light">Support the challenge</h2>
+          <p class="lucky__text" id="supportNote"></p>
+          <div id="supportBox"></div>
+        </div>
+        <div>
+          <h3 class="support__h3">Brands and sponsors</h3>
+          <p class="lucky__text lucky__text--muted">I post six times a day across every platform from the streets of Abuja. Ride along as a sponsor, ambassador or supplier.</p>
+          <form class="card form" data-form="partner" novalidate>
+            <label for="pName">Your name</label>
+            <input id="pName" name="name" required autocomplete="name">
+            <label for="pBrand">Brand or company</label>
+            <input id="pBrand" name="brand" autocomplete="organization">
+            <label for="pContact">Email or phone</label>
+            <input id="pContact" name="contact" required autocomplete="email">
+            <label for="pMsg2">What do you have in mind?</label>
+            <textarea id="pMsg2" name="message" rows="3"></textarea>
+            <button type="submit" class="btn btn--yellow">Send message</button>
+            <p class="form__msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+
+  <script src="data/site.js"></script>
+  <script src="data/challenge.js"></script>
+  <script src="data/portfolio.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>

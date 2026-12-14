@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 90 Day Hustle: $50 to $10,000</title>
+  <meta name="description" content="Starting with $50, trying to make $10,000 in 90 days on the streets of Abuja. Follow every day, grab a lucky number, suggest what I sell next.">
+  <meta property="og:title" content="$50 to $10,000 in 90 days">
+  <meta property="og:description" content="One hustler, one city, 90 days. Follow the challenge live.">
+  <meta name="theme-color" content="#0F4D3A">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <!-- HERO: traffic light -->
+    <section class="tl-hero" id="top" data-mode="day">
+      <div class="tl-sky" aria-hidden="true">
+        <svg class="px-cloud px-cloud--a" viewBox="0 0 16 8" shape-rendering="crispEdges"><path d="M5 1h4v1h1v1h2v1h2v1h1v3H1V6h1V4h2V2h1z" fill="#fff"/><path d="M1 7h14v1H1z" fill="#d9e4ff"/></svg>
+        <svg class="px-cloud px-cloud--b" viewBox="0 0 16 8" shape-rendering="crispEdges"><path d="M5 1h4v1h1v1h2v1h2v1h1v3H1V6h1V4h2V2h1z" fill="#fff"/><path d="M1 7h14v1H1z" fill="#d9e4ff"/></svg>
+        <svg class="px-cloud px-cloud--c" viewBox="0 0 16 8" shape-rendering="crispEdges"><path d="M5 1h4v1h1v1h2v1h2v1h1v3H1V6h1V4h2V2h1z" fill="#fff"/><path d="M1 7h14v1H1z" fill="#d9e4ff"/></svg>
+        <svg class="px-sun" viewBox="0 0 12 12" shape-rendering="crispEdges"><path d="M4 1h4v1h2v2h1v4h-1v2H8v1H4v-1H2V8H1V4h1V2h2z" fill="#FFD23F"/><path d="M4 3h2v1H4zM3 4h1v2H3z" fill="#fff6c7"/></svg>
+        <span class="px-star" style="left:8%;top:22%"></span><span class="px-star" style="left:22%;top:60%"></span>
+        <span class="px-star" style="left:38%;top:12%"></span><span class="px-star" style="left:63%;top:18%"></span>
+        <span class="px-star" style="left:76%;top:56%"></span><span class="px-star" style="left:90%;top:30%"></span>
+        <span class="px-star" style="left:52%;top:70%"></span><span class="px-star" style="left:14%;top:84%"></span>
+      </div>
+      <div class="wrap tl-grid">
+        <div class="tl-name">
+          <p class="tl-name__big" id="tlName">Your Name</p>
+          <p class="tl-small">Brand &amp; UI designer<br>Abuja, Nigeria</p>
+        </div>
+        <p class="tl-clock"><span id="abujaTime">--:--</span><br>in Abuja right now</p>
+
+        <h1 class="tl-title">
+          <span class="tl-from" id="heroStart">$50</span>
+          <span class="sr"> to </span>
+          <span class="tl-to" id="heroGoal">$10,000</span>
+          <span class="tl-in">in <span id="heroDays">90</span> days</span>
+        </h1>
+
+        <div class="tl-scene" id="tlScene">
+          <div class="tl-pole" aria-hidden="true">
+            <span class="sticker sticker--star"></span>
+            <span class="sticker sticker--coin">$50</span>
+            <span class="sticker sticker--naira">₦</span>
+            <span class="sticker sticker--check"></span>
+          </div>
+          <div class="tl-arrow" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><path d="M8 20h22M21 11l9 9-9 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="tl-rig" aria-hidden="true">
+            <div class="tl-box">
+              <div class="face face--front"></div>
+              <div class="face face--back"></div>
+              <div class="face face--left"></div>
+              <div class="face face--right"></div>
+              <div class="face face--top"></div>
+              <div class="face face--bottom"></div>
+            </div>
+          </div>
+        </div>
+
+        <a class="burst" href="#lucky">
+          <svg viewBox="0 0 200 140" aria-hidden="true"><polygon points="100,4 116,30 150,10 146,44 196,40 162,66 194,92 150,92 160,132 120,108 100,138 82,108 40,132 50,94 4,96 38,68 6,40 54,44 50,8 86,30" fill="#fff" stroke="#1D1B24" stroke-width="4" stroke-linejoin="round"/></svg>
+          <span>Buy anything,<br>get a lucky<br>number</span>
+        </a>
+
+        <div class="tl-foot">
+          <p class="tl-status" id="tlStatus" aria-live="polite"></p>
+          <div class="tl-modes" role="group" aria-label="Preview the light">
+            <button type="button" class="tl-mode" data-set="morning">Morning</button>
+            <button type="button" class="tl-mode" data-set="day">Day</button>
+            <button type="button" class="tl-mode" data-set="night">Night</button>
+            <button type="button" class="tl-mode" data-set="live" aria-pressed="true">Live</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero hero--ticket torn">
+      <div class="wrap">
+        <p class="hero__line" id="heroLine"></p>
+
+        <div class="ticket" aria-labelledby="ticketTitle">
+          <div class="ticket__main">
+            <h2 class="ticket__title" id="ticketTitle">Raised so far</h2>
+            <p class="ticket__amount"><span id="raisedUSD">$0</span></p>
+            <p class="ticket__sub"><span id="raisedNGN">₦0</span> in naira</p>
+            <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bar" aria-label="Progress to goal">
+              <div class="bar__fill" id="barFill"></div>
+            </div>
+            <p class="ticket__pct"><span id="pct">0%</span> of the way to <span id="goalAgain">$10,000</span></p>
+          </div>
+          <div class="ticket__stub">
+            <p class="stub__label">Masaka</p>
+            <p class="stub__line" aria-hidden="true"></p>
+            <p class="stub__label">Abuja</p>
+            <p class="stub__days"><strong id="daysLeft">90</strong> days left</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY -->
+    <section class="why">
+      <div class="wrap why__grid">
+        <h2 class="h2">Why I'm doing this</h2>
+        <div class="why__body" id="whyBody"></div>
+      </div>
+    </section>
+
+    <!-- ROUTE -->
+    <section class="route torn" id="route">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2">The route</h2>
+          <p class="lede">Every stop is a day. Tap a finished one to see what happened.</p>
+        </div>
+        <div class="handheld">
+          <div class="handheld__btns handheld__btns--l" aria-hidden="true"><span></span><span></span></div>
+          <div class="handheld__bezel">
+            <p class="handheld__label">90 Day Hustle</p>
+            <div class="handheld__screen">
+              <ol class="stops" id="stops" aria-label="90 day progress"></ol>
+              <div class="stop-detail" id="stopDetail" aria-live="polite" hidden></div>
+            </div>
+            <p class="handheld__label handheld__label--b">Masaka to Abuja</p>
+          </div>
+          <div class="handheld__btns handheld__btns--r" aria-hidden="true"><span></span><span></span></div>
+        </div>
+        <ul class="legend" aria-label="Legend">
+          <li><span class="sw sw--done"></span>Done</li>
+          <li><span class="sw sw--today"></span>Today</li>
+          <li><span class="sw sw--next"></span>Coming up</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LOG -->
+    <section class="log" id="log">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2">Daily log</h2>
+          <p class="lede">What I sold, what I made, and what I learned. Newest first.</p>
+        </div>
+        <div id="logList" class="log__list"></div>
+      </div>
+    </section>
+
+    <!-- LUCKY NUMBER -->
+    <section class="lucky torn" id="lucky">
+      <div class="wrap lucky__grid">
+        <div>
+          <h2 class="h2 h2--light">Bought something? Register your number.</h2>
+          <p class="lucky__text">Every buyer gets a card with a number. If I hit the goal, <strong id="luckyShare">10%</strong> of everything I make is shared between <strong id="luckyWinners">5 to 10</strong> lucky numbers, drawn live on <strong id="luckyWhere">TikTok Live</strong>.</p>
+          <p class="lucky__text lucky__text--muted">Only your number is required. A name or handle just helps me reach you if you win.</p>
+        </div>
+        <form class="card form" data-form="luckyNumber" novalidate>
+          <label for="luckyCode">Your card number</label>
+          <input id="luckyCode" name="number" required autocomplete="off" placeholder="e.g. 0427">
+          <label for="luckyName">Name or social handle <span class="opt">(optional)</span></label>
+          <input id="luckyName" name="name" autocomplete="nickname">
+          <label for="luckyPhone">Phone or email <span class="opt">(optional)</span></label>
+          <input id="luckyPhone" name="contact" autocomplete="email">
+          <button type="submit" class="btn btn--yellow">Register my number</button>
+          <p class="form__msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- IDEAS -->
+    <section class="ideas" id="ideas">
+      <div class="wrap ideas__grid">
+        <div>
+          <h2 class="h2">What should I sell next?</h2>
+          <p class="lede">Dare me. The best ideas make it into the challenge, and you get the credit on camera.</p>
+          <ul class="chips" id="chips" aria-label="Already on the list"></ul>
+        </div>
+        <form class="card form" data-form="ideas" novalidate>
+          <label for="ideaText">Your idea</label>
+          <textarea id="ideaText" name="idea" rows="4" required placeholder="Sell roasted corn outside a church on Sunday at 3x the price"></textarea>
+          <label for="ideaHandle">Your handle <span class="opt">(optional, for the shout-out)</span></label>
+          <input id="ideaHandle" name="handle">
+          <button type="submit" class="btn btn--green">Send my idea</button>
+          <p class="form__msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- GIVEBACK -->
+    <section class="give">
+      <div class="wrap give__grid">
+        <p class="give__big" aria-hidden="true">10%</p>
+        <div>
+          <h2 class="h2">If I make it, you eat too</h2>
+          <p class="lede">If I reach the goal, 10% goes back out: to lucky-number holders and to people with good ideas who need a push to start. Every payout will be posted here.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="selected torn">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="h2">Off camera, I design for a living</h2>
+          <p class="lede">Brand identity, apps and websites. Here's some of the work. <a href="work.html">See all projects</a></p>
+        </div>
+        <div class="selected__grid" id="selectedWork"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="data/site.js"></script>
+  <script src="data/challenge.js"></script>
+  <script src="data/portfolio.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/home.js"></script>
+  <script src="assets/js/traffic.js"></script>
+</body>
+</html>
